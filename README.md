@@ -1,27 +1,31 @@
-# Genome resources for Serbian *Xanthomonas phaseoli* isolates
+# Serbian bean isolates of *Xanthomonas* | *X. phaseoli* project
 
-This repository documents short-read assembly commands for 4 paired-end sequencing runs associated with Serbian *Xanthomonas phaseoli*.
+**[BioProject PRJNA985259](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985259)** · [SRA reads](https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA985259) · [NCBI assemblies](https://www.ncbi.nlm.nih.gov/datasets/genome/?bioproject=PRJNA985259)
 
-## Project at a glance
+The original collection list records **XB42, XB52, XB61 and XB71** from bean at Rimski Šančevi, Serbia, in 2016. It uses the name *Xanthomonas axonopodis* pv. *phaseoli*. Later project notes describe three bean isolates as *X. phaseoli* pv. *phaseoli*. The [nomenclature review](LITERATURE_CONTEXT.md) explains why the historical label alone cannot resolve their identities.
 
-Four historical paired-end read datasets are recorded. The tracked archive contains assembly commands but no assembly quality reports or comparative results. Species and pathovar identity, host, collection history and versioned public assembly associations remain to be reconciled.
+## Released GenBank records
 
-- [Dataset and software provenance](DATASET.md)
-- [Current provenance checkpoint and outstanding evidence](PROVENANCE_CHECKPOINT.md)
-- [Literature, taxonomy and publication context](LITERATURE_CONTEXT.md)
-- [Research roadmap and manuscript plan](RESEARCH_ROADMAP.md)
-- [Research handover](RESEARCH_HANDOVER.md)
+The GenBank release notice pairs each BioSample with a whole-genome shotgun (WGS) master. Cite **PRJNA985259** for the reads. [Download the accession table](data/genbank.tsv).
 
-## Raw sequencing data
+| BioSample | WGS master |
+| --- | --- |
+| [SAMN35794976](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794976) | [JAUALJ000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALJ000000000) |
+| [SAMN35794977](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794977) | [JAUALI000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALI000000000) |
+| [SAMN35794978](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794978) | [JAUALH000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALH000000000) |
 
-| SRA run |
-|---|
-| [SRR24958746](https://www.ncbi.nlm.nih.gov/sra/SRR24958746) |
-| [SRR24958747](https://www.ncbi.nlm.nih.gov/sra/SRR24958747) |
-| [SRR24958748](https://www.ncbi.nlm.nih.gov/sra/SRR24958748) |
-| [SRR24958749](https://www.ncbi.nlm.nih.gov/sra/SRR24958749) |
+## Historical runs and local Unicycler drafts
 
-Run accessions are transcribed from the [recorded commands](01_unicycler_assemblies/commands.sh). Strain, BioSample, BioProject and assembly accession associations are not yet independently reconciled here.
+The [commands](01_unicycler_assemblies/commands.sh) list four runs. Three local FASTA filenames identify runs. **The two tables cannot yet be joined by row order.** The links between runs, BioSamples and XB identifiers remain unresolved.
+
+| SRA run | Contigs | Total bp | N50 (bp) | Longest (bp) | GC (%) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [SRR24958746](https://www.ncbi.nlm.nih.gov/sra/SRR24958746) | No file supplied | — | — | — | — |
+| [SRR24958747](https://www.ncbi.nlm.nih.gov/sra/SRR24958747) | 194 | 5,022,639 | 95,934 | 224,725 | 64.942 |
+| [SRR24958748](https://www.ncbi.nlm.nih.gov/sra/SRR24958748) | 183 | 5,038,105 | 100,050 | 245,959 | 64.945 |
+| [SRR24958749](https://www.ncbi.nlm.nih.gov/sra/SRR24958749) | 195 | 4,969,024 | 95,737 | 224,585 | 64.975 |
+
+[Assembly statistics and SHA-256 checksums](data/assemblies.tsv) describe the local files. GenBank processing may change sequence records. See [methods](DATASET.md), [evidence and limitations](PROVENANCE_CHECKPOINT.md), [research roadmap](RESEARCH_ROADMAP.md) and [handover](RESEARCH_HANDOVER.md).
 
 ## Workflow
 
@@ -34,7 +38,7 @@ The wrapper and raw reads are not tracked; review software versions and supply t
 
 ## Related research resources
 
-Published companion studies include the [Serbian *X. campestris* genome resource](https://doi.org/10.1099/acmi.0.000870.v3) (2024) and [Serbian *X. euvesicatoria* genome resource](https://doi.org/10.1099/acmi.0.001138.v4) (2026). These are distinct collections, not evidence of the identity or host of the four records here.
+Published companion studies include the [Serbian *X. campestris* genome resource](https://doi.org/10.1099/acmi.0.000870.v3) (2024) and [Serbian *X. euvesicatoria* genome resource](https://doi.org/10.1099/acmi.0.001138.v4) (2026). These are distinct collections, not evidence of individual strain assignments here.
 
 
 See the [central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes) for assembly provenance, public accession reconciliation and selection evidence, and its [companion repository index](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/RELATED_REPOSITORIES.md). Shared strains or projects do not establish sequence identity between assembly versions.

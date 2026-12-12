@@ -13,6 +13,4 @@ The four records in this repository have not been independently reconciled to st
 
 Both articles are published Technical Resources. They are relevant precedents for a descriptive genome-resource article, not evidence of shared isolate identities or equivalent sampling. See also the [Xcc repository](https://github.com/davidjstudholme/xanthomonas-campestris-serbia), [Xeu repository](https://github.com/davidjstudholme/xanthomonas-euvesicatoria-serbia) and [X. arboricola repository](https://github.com/davidjstudholme/xanthomonas-arboricola-serbia).
 
-## Evidence status
-
-The historical archive records four paired-end read accessions and assembly commands. Searches for the exact run identifiers did not return independently verifiable study metadata in this review. No new assembly or comparative analysis was performed. A manuscript title and claims should remain provisional until the historical local evidence is recovered and checked.
+See the [collection and release records](PROVENANCE_CHECKPOINT.md) for the study-specific evidence.
