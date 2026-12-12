@@ -7,6 +7,7 @@ This repository documents short-read assembly commands for 4 paired-end sequenci
 Four historical paired-end read datasets are recorded. The tracked archive contains assembly commands but no assembly quality reports or comparative results. Species and pathovar identity, host, collection history and versioned public assembly associations remain to be reconciled.
 
 - [Dataset and software provenance](DATASET.md)
+- [Current provenance checkpoint and outstanding evidence](PROVENANCE_CHECKPOINT.md)
 - [Literature, taxonomy and publication context](LITERATURE_CONTEXT.md)
 - [Research roadmap and manuscript plan](RESEARCH_ROADMAP.md)
 - [Research handover](RESEARCH_HANDOVER.md)
