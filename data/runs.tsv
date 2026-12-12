@@ -1,0 +1,5 @@
+run	experiment	biosample	sra_sample	isolate	whri	spots	bases	assembly_status
+SRR24958746	SRX20716785	SAMN35794979	SRS18008242	XB52	10164	1	302	insufficient_archived_data
+SRR24958747								local_draft_available
+SRR24958748								local_draft_available
+SRR24958749								local_draft_available

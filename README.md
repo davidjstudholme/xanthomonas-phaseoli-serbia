@@ -16,11 +16,13 @@ The GenBank release notice pairs each BioSample with a whole-genome shotgun (WGS
 
 ## Historical runs and local Unicycler drafts
 
-The [commands](01_unicycler_assemblies/commands.sh) list four runs. Three local FASTA filenames identify runs. **The two tables cannot yet be joined by row order.** The links between runs, BioSamples and XB identifiers remain unresolved.
+The [commands](01_unicycler_assemblies/commands.sh) list four runs. Three local FASTA filenames identify runs. **The two tables cannot yet be joined by row order.**
+
+**Why only three drafts?** The [SRA experiment](https://www.ncbi.nlm.nih.gov/sra/SRX20716785) for XB52 (WHRI 10164, [SAMN35794979](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794979)) reports **one paired-end spot totalling 302 bases**. SRR24958746 has insufficient data for genome assembly. Its BioSample is absent from the three releases above. The [run inventory](data/runs.tsv) leaves the other three strain assignments open.
 
 | SRA run | Contigs | Total bp | N50 (bp) | Longest (bp) | GC (%) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [SRR24958746](https://www.ncbi.nlm.nih.gov/sra/SRR24958746) | No file supplied | — | — | — | — |
+| [SRR24958746](https://www.ncbi.nlm.nih.gov/sra/SRR24958746) | Insufficient data | — | — | — | — |
 | [SRR24958747](https://www.ncbi.nlm.nih.gov/sra/SRR24958747) | 194 | 5,022,639 | 95,934 | 224,725 | 64.942 |
 | [SRR24958748](https://www.ncbi.nlm.nih.gov/sra/SRR24958748) | 183 | 5,038,105 | 100,050 | 245,959 | 64.945 |
 | [SRR24958749](https://www.ncbi.nlm.nih.gov/sra/SRR24958749) | 195 | 4,969,024 | 95,737 | 224,585 | 64.975 |
