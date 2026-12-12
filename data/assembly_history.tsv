@@ -1,0 +1,3 @@
+strain	assembly_name	genbank_assembly	refseq_assembly	assembly_level	revision_date
+XB42	ASM3034587v1	GCA_030345875.1	GCF_030345875.1	Contig	2023-06-26
+XB42	ASM3034587v2	GCA_030345875.2	GCF_030345875.2	Contig	2024-09-28

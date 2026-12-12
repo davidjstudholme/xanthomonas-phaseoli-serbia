@@ -16,3 +16,14 @@ The repeated GenBank notices refer to one submission. The accession assignment a
 The BioSample table joins the screenshot to the release notice by exact BioSample accession. Blank WGS means no match in this release. SRS identifiers refer to samples. They cannot establish SRR run assignments by numerical order. The blank isolate for SRR24958746 reflects the label conflict.
 
 The taxonomy check status is transcribed from NCBI. It does not independently establish pathovar identity. The conflicting title for WHRI 10164 was excluded from the strain match.
+
+## XB42 assembly history
+
+The NCBI Datasets revision history supplied for XB42 (WHRI 10162) lists two versions. Each has both a GenBank and a RefSeq accession.
+
+| Date | Assembly | GenBank | RefSeq | Level |
+| --- | --- | --- | --- | --- |
+| 2023-06-26 | ASM3034587v1 | [GCA_030345875.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030345875.1/) | [GCF_030345875.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030345875.1/) | Contig |
+| 2024-09-28 | ASM3034587v2 | [GCA_030345875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030345875.2/) | [GCF_030345875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030345875.2/) | Contig |
+
+The [revision table](data/assembly_history.tsv) covers XB42 only. Both versions are contig-level. The history does not specify which sequences changed, why the assembly was revised or which version matches a local FASTA.
