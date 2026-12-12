@@ -4,7 +4,7 @@
 
 Chen et al. (2021), *Common bacterial blight of bean: a model of seed transmission and pathological convergence*, Molecular Plant Pathology 22:1464–1480, [DOI: 10.1111/mpp.13067](https://doi.org/10.1111/mpp.13067), reviews common bacterial blight and its association with two distinct species: *Xanthomonas phaseoli* pv. *phaseoli* and *Xanthomonas citri* pv. *fuscans*. The review explains changes in historical nomenclature. These distinctions are important when interpreting historical collection labels.
 
-SRA labels WHRI 10164 (conflicting XB52/XB61 identifiers) as *X. phaseoli* pv. *phaseoli*. The [archived run](PROVENANCE_CHECKPOINT.md) contains too little sequence for independent genome-based confirmation.
+SRA labels XB52 (WHRI 10164) as *X. phaseoli* pv. *phaseoli*. The [archived run](PROVENANCE_CHECKPOINT.md) contains too little sequence for independent genome-based confirmation.
 
 ## Published companion studies
 

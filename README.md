@@ -8,11 +8,11 @@ The original collection list records **XB42, XB52, XB61 and XB71** from bean at 
 
 The GenBank release notice pairs each BioSample with a whole-genome shotgun (WGS) master. Cite **PRJNA985259** for the reads. [Download the accession table](data/genbank.tsv).
 
-| Strain | WHRI | BioSample | WGS master |
-| --- | --- | --- | --- |
-| XB71 | 10165 | [SAMN35794976](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794976) | [JAUALJ000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALJ000000000) |
-| XB42 | 10162 | [SAMN35794977](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794977) | [JAUALI000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALI000000000) |
-| XB52 | 10163 | [SAMN35794978](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794978) | [JAUALH000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALH000000000) |
+| Strain | WHRI | BioSample | WGS master | GenBank | RefSeq |
+| --- | --- | --- | --- | --- | --- |
+| XB71 | 10165 | [SAMN35794976](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794976) | [JAUALJ000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALJ000000000) | [GCA_030345935.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030345935.2/) | [GCF_030345935.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030345935.2/) |
+| XB42 | 10162 | [SAMN35794977](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794977) | [JAUALI000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALI000000000) | [GCA_030345875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030345875.2/) | [GCF_030345875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030345875.2/) |
+| XB52 | 10163 | [SAMN35794978](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794978) | [JAUALH000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALH000000000) | [GCA_030345865.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030345865.2/) | [GCF_030345865.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030345865.2/) |
 
 **WHRI 10164 has conflicting labels.** The BioSample and SRA titles say XB52, while the BioSample `isolate` field says XB61. WHRI 10163 consistently identifies XB52. The [four BioSample records](data/biosamples.tsv) preserve both fields pending confirmation from the original sample sheet.
 
