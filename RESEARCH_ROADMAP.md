@@ -13,3 +13,5 @@ Provisional scientific objective: document four historical Serbian *Xanthomonas 
 | Manuscript planning | Supported descriptive findings, limitations and archival documentation | Planned |
 
 A provisional title is *Genome sequence resources for four Serbian Xanthomonas phaseoli records*. A resource article may be appropriate if isolate identities, deposits and provenance are confirmed. Do not assume bean host, pathovar identity, novelty or representativeness. No new genomic analysis was conducted for this roadmap.
+
+The [literature context](LITERATURE_CONTEXT.md) distinguishes the two common bacterial blight-associated taxa and provides published Serbian companion-resource precedents. These are background, not confirmed identities of the four records.
