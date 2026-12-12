@@ -4,21 +4,23 @@
 
 The original collection list records **XB42, XB52, XB61 and XB71** from bean at Rimski Šančevi, Serbia, in 2016. It uses the name *Xanthomonas axonopodis* pv. *phaseoli*. Later project notes describe three bean isolates as *X. phaseoli* pv. *phaseoli*. The [nomenclature review](LITERATURE_CONTEXT.md) explains why the historical label alone cannot resolve their identities.
 
-## Released GenBank records
+## BioSamples and released genomes
 
 The GenBank release notice pairs each BioSample with a whole-genome shotgun (WGS) master. Cite **PRJNA985259** for the reads. [Download the accession table](data/genbank.tsv).
 
-| BioSample | WGS master |
-| --- | --- |
-| [SAMN35794976](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794976) | [JAUALJ000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALJ000000000) |
-| [SAMN35794977](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794977) | [JAUALI000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALI000000000) |
-| [SAMN35794978](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794978) | [JAUALH000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALH000000000) |
+| Strain | WHRI | BioSample | WGS master |
+| --- | --- | --- | --- |
+| XB71 | 10165 | [SAMN35794976](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794976) | [JAUALJ000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALJ000000000) |
+| XB42 | 10162 | [SAMN35794977](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794977) | [JAUALI000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALI000000000) |
+| XB52 | 10163 | [SAMN35794978](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794978) | [JAUALH000000000](https://www.ncbi.nlm.nih.gov/nuccore/JAUALH000000000) |
+
+**WHRI 10164 has conflicting labels.** The BioSample and SRA titles say XB52, while the BioSample `isolate` field says XB61. WHRI 10163 consistently identifies XB52. The [four BioSample records](data/biosamples.tsv) preserve both fields pending confirmation from the original sample sheet.
 
 ## Historical runs and local Unicycler drafts
 
 The [commands](01_unicycler_assemblies/commands.sh) list four runs. Three local FASTA filenames identify runs. **The two tables cannot yet be joined by row order.**
 
-**Why only three drafts?** The [SRA experiment](https://www.ncbi.nlm.nih.gov/sra/SRX20716785) for XB52 (WHRI 10164, [SAMN35794979](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794979)) reports **one paired-end spot totalling 302 bases**. SRR24958746 has insufficient data for genome assembly. Its BioSample is absent from the three releases above. The [run inventory](data/runs.tsv) leaves the other three strain assignments open.
+**Why only three drafts?** The [SRA experiment](https://www.ncbi.nlm.nih.gov/sra/SRX20716785) for WHRI 10164 ([SAMN35794979](https://www.ncbi.nlm.nih.gov/biosample/SAMN35794979)) reports **one paired-end spot totalling 302 bases**. SRR24958746 has insufficient data for genome assembly. Its BioSample is absent from the three releases above. The [run inventory](data/runs.tsv) leaves the other three strain assignments open.
 
 | SRA run | Contigs | Total bp | N50 (bp) | Longest (bp) | GC (%) |
 | --- | ---: | ---: | ---: | ---: | ---: |

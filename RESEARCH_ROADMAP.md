@@ -1,6 +1,6 @@
 # Research roadmap
 
-A genome resource article could document bean-associated *Xanthomonas* from Rimski Šančevi in 2016. The [current evidence](PROVENANCE_CHECKPOINT.md) supports three released WGS projects. XB52 has insufficient archived reads for assembly. The three drafts still need individual strain assignments.
+A genome resource article could document bean-associated *Xanthomonas* from Rimski Šančevi in 2016. The [current evidence](PROVENANCE_CHECKPOINT.md) supports three released WGS projects. WHRI 10164 (conflicting XB52/XB61 labels) has insufficient archived reads for assembly. The three drafts still need individual strain assignments.
 
 1. Resolve the [run and sample links](RESEARCH_HANDOVER.md) and document any differences between the collection and deposited set.
 2. Record versioned GenBank assembly accessions and distinguish published assembly statistics from [local measurements](DATASET.md).

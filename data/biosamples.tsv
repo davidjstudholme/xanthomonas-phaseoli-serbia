@@ -1,0 +1,5 @@
+biosample	sra_sample	whri	title_code	attribute_name	attribute_code	label_status	wgs_master
+SAMN35794976	SRS18008239	10165	XB71	strain	XB71	concordant	JAUALJ000000000
+SAMN35794977	SRS18008240	10162	XB42	strain	XB42	concordant	JAUALI000000000
+SAMN35794978	SRS18008241	10163	XB52	strain	XB52	concordant	JAUALH000000000
+SAMN35794979	SRS18008242	10164	XB52	isolate	XB61	conflict	
