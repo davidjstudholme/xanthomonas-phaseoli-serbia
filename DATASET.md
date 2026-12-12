@@ -18,3 +18,5 @@ References: [SRA archive, Leinonen et al. (2011)](https://doi.org/10.1093/nar/gk
 Published Serbian research on common bacterial blight of bean includes historical nomenclature, as recorded in the [EPPO distribution entry](https://gd.eppo.int/taxon/XANTPH/distribution/RS). This provides regional context, not evidence that the four study isolates came from bean or belong to pv. *phaseoli*. Maintain historical labels separately from any reviewed taxonomic interpretation. The public assembly associations and current records could not be independently established in this review.
 
 See [literature context](LITERATURE_CONTEXT.md) for a peer-reviewed review of common bacterial blight nomenclature and confirmed companion publication citations. No study-specific taxonomic assignment follows from these references.
+
+A subsequent [provenance checkpoint](PROVENANCE_CHECKPOINT.md) records the attempted NCBI/ENA lookup and confirms that study-specific metadata remain unresolved.
