@@ -16,7 +16,7 @@ The GenBank release notice pairs each BioSample with a whole-genome shotgun (WGS
 
 **WHRI 10164 has conflicting labels.** The BioSample and SRA titles say XB52, while the BioSample `isolate` field says XB61. WHRI 10163 consistently identifies XB52. The [four BioSample records](data/biosamples.tsv) preserve both fields pending confirmation from the original sample sheet.
 
-[XB42 revision history](PROVENANCE_CHECKPOINT.md#xb42-assembly-history) records contig-level assemblies on 26 June 2023 (v1) and 28 September 2024 (v2).
+[XB42 revision history](PROVENANCE_CHECKPOINT.md#xb42-assembly-history) records contig-level assemblies on 26 June 2023 (v1) and 28 September 2024 (v2). The [XB42 methods and annotation table](DATASET.md#xb42-assembly-and-annotation-history) documents the change from SPAdes 3.15.1 to Unicycler 0.5.1 with SPAdes 4.0.0.
 
 ## Historical runs and local Unicycler drafts
 

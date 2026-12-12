@@ -27,3 +27,5 @@ The NCBI Datasets revision history supplied for XB42 (WHRI 10162) lists two vers
 | 2024-09-28 | ASM3034587v2 | [GCA_030345875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030345875.2/) | [GCF_030345875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030345875.2/) | Contig |
 
 The [revision table](data/assembly_history.tsv) covers XB42 only. Both versions are contig-level. The history does not specify which sequences changed, why the assembly was revised or which version matches a local FASTA.
+
+The [assembly methods and annotation counts](DATASET.md#xb42-assembly-and-annotation-history) were transcribed from the supplied NCBI Datasets screenshots. The duplicated version prefix in the v1 SPAdes entry was normalised to 3.15.1.
